@@ -1,6 +1,6 @@
 # Infrastructure code conventions
 
-Read the [general conventions](https://github.com/personal-tutor/personal-ai-tutor-backend/blob/main/docs/general-conventions.md) first.
+Read the [general conventions](https://github.com/personal-tutor/claude-kit/blob/main/skills/code-conventions/SKILL.md) first.
 
 ## Terraform
 
