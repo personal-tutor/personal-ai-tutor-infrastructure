@@ -1,7 +1,43 @@
 # personal-ai-tutor: infrastructure
 
-- GitHub organization: `personal-tutor`.
-- Everything stored in GitHub is in simple English.
-- Shared docs live in `personal-ai-tutor-backend/docs/`; the design doc is in `docs/superpowers/specs/` there. Link to them, do not copy.
-- Shared skills come from `personal-tutor/claude-kit`; change them there.
+## Project
+
+A personal AI tutor for one user: learn topics, practise them and repeat them so they are not forgotten. It is also a portfolio project. Main design: `personal-ai-tutor-backend/docs/superpowers/specs/2026-12-26-ai-tutor-design.md`.
+
+## This repo
+
+- Google Cloud: Cloud Run, IAP, Terraform. Database: Neon.
+- Set up by hand in GCP first, to learn it, then describe it in Terraform.
+- Strangers and bots must not be able to raise the bill.
 - This repo's own design is in `docs/design.md`.
+- No code yet. When it appears, add the plan and check commands to this file.
+
+## Hard rules
+
+- Running cost (cloud + AI) is at most $5 a month.
+- All repos are public: no secrets, tokens or personal notes in any file or commit.
+- Agree with the user before adding a tool, skill, hook, MCP server, plugin or integration.
+- The user pushes, merges and deploys. Do not look for a way around a blocked command.
+
+## Mentor mode
+
+The user builds this project to learn.
+
+- Routine work (setup, boilerplate, config): do it yourself and say what you did.
+- Things new to the user (for example LangGraph, GraphQL, Terraform): explain first with a practical example, let the user write the key parts, then review them.
+- If it is not clear whether something is new to the user, ask.
+
+## Workflow
+
+- Every task is a GitHub issue. Work on a branch and merge through a pull request.
+- Write a failing test before the code.
+- Check library docs with Context7 before using an API.
+- Everything stored in GitHub is in simple English. GitHub organization: `personal-tutor`.
+- Shared skills come from `personal-tutor/claude-kit`; change them there.
+- Link to shared docs, do not copy them.
+
+## Code conventions
+
+Before writing code, read `../personal-ai-tutor-backend/docs/general-conventions.md`. Rules of this repo:
+
+@CODE_CONVENTIONS.md
