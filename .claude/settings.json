@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "dev-kit": {
+      "source": {
+        "source": "github",
+        "repo": "personal-tutor/claude-kit"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "dev-kit@dev-kit": true
+  }
+}
