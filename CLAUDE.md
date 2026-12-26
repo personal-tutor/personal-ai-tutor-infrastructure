@@ -30,6 +30,7 @@ The user builds this project to learn.
 ## Workflow
 
 - Every task is a GitHub issue. Work on a branch and merge through a pull request.
+- Write the PR description with the template: https://github.com/personal-tutor/.github/blob/main/PULL_REQUEST_TEMPLATE.md
 - Write a failing test before the code.
 - Check library docs with Context7 before using an API.
 - Everything stored in GitHub is in simple English. GitHub organization: `personal-tutor`.
