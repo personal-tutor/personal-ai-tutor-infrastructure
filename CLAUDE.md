@@ -11,6 +11,7 @@ A personal AI tutor for one user: learn topics, practise them and repeat them so
 - Strangers and bots must not be able to raise the bill.
 - This repo's own design is in `docs/design.md`.
 - No code yet. When it appears, add the plan and check commands to this file.
+- Git hooks: run `lefthook install` once per clone. Setup: [claude-setup.md](https://github.com/personal-tutor/claude-kit/blob/main/docs/claude-setup.md#git-hooks).
 
 ## Hard rules
 

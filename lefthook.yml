@@ -1,0 +1,16 @@
+# Git hooks. The shared checks come from claude-kit: https://github.com/personal-tutor/claude-kit
+# To update them, change "ref" to a newer tag and run "lefthook dump" to check.
+remotes:
+  - git_url: https://github.com/personal-tutor/claude-kit
+    ref: hooks-v1
+    configs:
+      - lefthook/common.yml
+      - lefthook/terraform.yml
+
+# Repeated from common.yml: secrets are still checked if claude-kit cannot be fetched.
+assert_lefthook_installed: true
+
+pre-commit:
+  jobs:
+    - name: gitleaks
+      run: gitleaks git --pre-commit --staged --redact --verbose
