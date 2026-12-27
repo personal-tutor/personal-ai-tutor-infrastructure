@@ -2,7 +2,7 @@
 
 ## Project
 
-A personal AI tutor for one user: learn topics, practise them and repeat them so they are not forgotten. It is also a portfolio project. Main design: `personal-ai-tutor-backend/docs/superpowers/specs/2026-12-26-ai-tutor-design.md`.
+A personal AI tutor for one user: learn topics, practise them and repeat them so they are not forgotten. It is also a portfolio project. Main design: `claude-kit/docs/product/ai-tutor-design.md`.
 
 ## This repo
 
@@ -38,7 +38,7 @@ The user builds this project to learn.
 - Everything stored in GitHub is in simple English. GitHub organization: `personal-tutor`.
 - Shared skills come from `personal-tutor/claude-kit`; change them there.
 - Claude tools and decisions about them: [claude-setup.md](https://github.com/personal-tutor/claude-kit/blob/main/docs/claude-setup.md).
-- Link to shared docs, do not copy them.
+- Shared docs live in [claude-kit/docs/product](https://github.com/personal-tutor/claude-kit/tree/main/docs/product). Link to them, do not copy them.
 
 ## Code conventions
 
