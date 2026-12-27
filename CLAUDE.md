@@ -31,6 +31,7 @@ The user builds this project to learn.
 ## Workflow
 
 - Every task is a GitHub issue. Work on a branch and merge through a pull request.
+- For GitHub (pull requests, issues, project board, repo files) use the GitHub MCP tools, not `gh` commands. Use `gh` only when MCP has no tool for the job, and say why. Use `git` for local work and push.
 - Write the PR description with the template: https://github.com/personal-tutor/.github/blob/main/PULL_REQUEST_TEMPLATE.md
 - Write a failing test before the code.
 - Check library docs with Context7 before using an API.
