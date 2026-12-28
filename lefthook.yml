@@ -2,7 +2,7 @@
 # To update them, change "ref" to a newer tag and run "lefthook dump" to check.
 remotes:
   - git_url: https://github.com/personal-tutor/claude-kit
-    ref: hooks-v1
+    ref: hooks-v2
     configs:
       - lefthook/common.yml
       - lefthook/terraform.yml
