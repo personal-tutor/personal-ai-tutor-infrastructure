@@ -1,0 +1,13 @@
+name: Claude review
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+
+jobs:
+  review:
+    permissions:
+      contents: read
+      pull-requests: write
+    uses: personal-tutor/claude-kit/.github/workflows/claude-review.yml@review-v1
+    secrets: inherit
