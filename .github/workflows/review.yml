@@ -9,5 +9,7 @@ jobs:
     permissions:
       contents: read
       pull-requests: write
-    uses: personal-tutor/claude-kit/.github/workflows/claude-review.yml@review-v1
-    secrets: inherit
+    uses: personal-tutor/claude-kit/.github/workflows/claude-review.yml@review-v2
+    # Only the one secret that the review needs.
+    secrets:
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
