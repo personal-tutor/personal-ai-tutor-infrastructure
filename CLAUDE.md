@@ -18,7 +18,7 @@ A personal AI tutor for one user: learn topics, practise them and repeat them so
 - Running cost (cloud + AI) is at most $5 a month.
 - All repos are public: no secrets, tokens or personal notes in any file or commit.
 - Agree with the user before adding a tool, skill, hook, MCP server, plugin or integration.
-- The user pushes, merges and deploys. Do not look for a way around a blocked command.
+- Claude may push branches. The user merges and deploys, and only the user touches `main`. Do not look for a way around a blocked command or a review.
 
 ## Mentor mode
 
